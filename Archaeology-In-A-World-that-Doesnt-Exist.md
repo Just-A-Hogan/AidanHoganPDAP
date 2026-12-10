@@ -1,7 +1,7 @@
 # Doing Archaeology in a World that Doesn't Exist
 ### A Study of Inter-state Trade Relationships in A House Of Many Doors by Aidan Hogan
 
-
+My PDAP sought to research travel patterns across states in The House, a dimension from a very carefully constructed videogame about surviving in the house as a traveler, and creating a network node graph of travel distribution patterns. the Paradata Tab Contains my process, and the insights I have gained from collecting and processing this data. 
 
 | Source  | Target | Vessels (Weight)| 
 | ------------- | ------------- | ------------- | 
