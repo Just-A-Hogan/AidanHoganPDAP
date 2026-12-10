@@ -3,6 +3,8 @@
 
 My PDAP sought to research travel patterns across states in The House, a dimension from a very carefully constructed videogame about surviving in the house as a traveler, and creating a network node graph of travel distribution patterns. the Paradata Tab Contains my process, and the insights I have gained from collecting and processing this data. 
 
+Below is the distribution and travel patterns between the Twenty paths I examined in my research. The number of encountered vessels between two nodes is the weight of the network. 
+
 | Source  | Target | Vessels (Weight)| 
 | ------------- | ------------- | ------------- | 
 | City of Keys  | City of Engines | 29 | 
