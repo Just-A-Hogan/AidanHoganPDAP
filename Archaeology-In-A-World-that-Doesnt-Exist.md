@@ -34,3 +34,11 @@ Below is the distribution and travel patterns between the Twenty paths I examine
 
 <img width="1193" height="583" alt="image" src="https://github.com/user-attachments/assets/259a0fd7-b305-4468-a30b-978d40bc3b95" />
 
+There is a great deal of information to be gleaned from this data, especially within the greater context of the house. The City of Keys, seat of The Cities and originator of the Seven Colonies, is a highly connected trade hub, and the seat of power of the Governor, a dominant political faction in the house. The three capital cities, The City of Keys, Ghoulwatch, and Founders Flame, all served as hubs to the rest of their principalities, with a notable connector in The Principate being Eld Abrathat, which the game denotes as the heart of trade in the state. Notably, my earlier hypothesis that complex goods are more valuable for trade in a society that doesn't require significant quantities of necessities like water and food held true, accounting by what markets in each city consider the most valuable. A notable exception is Hextall, an academic city with an employed cook.
+
+The network graph also demonstrates just how insular settlements in The House are. The high level of centrality between the major capitals of The City of Keys and Founders Fire are telling of travel culture and conditions in the house. Because the Darkness is dangerous to traverse, travelers move from hub to hub, and then outward into the minor settlements surrounding them. Nobody is going from The City of Keys directly to Gandola, in the Principate. The trip is simply too far, for too little gain.
+
+Of the emerging communities, Gravespite is the only one which shows up as an isolated node. It is an insular and distrustful settlement without commerce, and as such, is only connected to the state of Ghoulwatch because it falls within it's territory.
+
+By engaging in archaeological thinking in A House Of Many Doors, I have learned more about how the cultures of The House function, what is valuable to them in trade and travel, and what to sell where. Not only is it a fascinating exercise, but it has also improved my gameplay, as I simply know more about the systems of the cities I am traveling between.
+
