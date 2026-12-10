@@ -29,7 +29,7 @@ I will herein define the methods I used to collect my inter-state travel data. F
 
 4. I then collated this data and visualized it as a network graph! The Weight Score is how many other-person-encounters I had on the road. See the main tab for the data. 
 
-## What my Data Tells Us 
+## What my Data Tells Us (Mirrored in Main tab)
 There is a great deal of information to be gleaned from this data, especially within the greater context of the house. The City of Keys, seat of The Cities and originator of the Seven Colonies, is a highly connected trade hub, and the seat of power of the Governor, a dominant political faction in the house. The three capital cities, The City of Keys, Ghoulwatch, and Founders Flame, all served as hubs to the rest of their principalities, with a notable connector in The Principate being Eld Abrathat, which the game denotes as the heart of trade in the state. Notably, my earlier hypothesis that complex goods are more valuable for trade in a society that doesn't require significant quantities of necessities like water and food held true, accounting by what markets in each city consider the most valuable. A notable exception is Hextall, an academic city with an employed cook. 
 
 The network graph also demonstrates just how _insular_ settlements in The House are. The high level of centrality between the major capitals of The City of Keys and Founders Fire are telling of travel culture and conditions in the house. Because the Darkness is dangerous to traverse, travelers move from hub to hub, and then outward into the minor settlements surrounding them. Nobody is going from The City of Keys directly to Gandola, in the Principate. The trip is simply too far, for too little gain. 
