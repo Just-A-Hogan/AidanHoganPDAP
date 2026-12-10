@@ -34,8 +34,9 @@ There is a great deal of information to be gleaned from this data, especially wi
 
 The network graph also demonstrates just how _insular_ settlements in The House are. The high level of centrality between the major capitals of The City of Keys and Founders Fire are telling of travel culture and conditions in the house. Because the Darkness is dangerous to traverse, travelers move from hub to hub, and then outward into the minor settlements surrounding them. Nobody is going from The City of Keys directly to Gandola, in the Principate. The trip is simply too far, for too little gain. 
 
-By engaging in archaeological thinking in A House Of Many Doors, I have learned more about how the cultures of The House function, what is valuable to them in trade and travel, and what to sell where. Not only is it a fascinating exercise, but it has also improved my gameplay, as I simply _know_ more about the systems of the cities I am traveling between. 
+Of the emerging communities, Gravespite is the only one which shows up as an isolated node. It is an insular and distrustful settlement without commerce, and as such, is only connected to the state of Ghoulwatch because it falls within it's territory. 
 
+By engaging in archaeological thinking in A House Of Many Doors, I have learned more about how the cultures of The House function, what is valuable to them in trade and travel, and what to sell where. Not only is it a fascinating exercise, but it has also improved my gameplay, as I simply _know_ more about the systems of the cities I am traveling between. 
 
 
 
