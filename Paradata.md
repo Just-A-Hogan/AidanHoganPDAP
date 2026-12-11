@@ -39,6 +39,15 @@ Of the emerging communities, Gravespite is the only one which shows up as an iso
 By engaging in archaeological thinking in A House Of Many Doors, I have learned more about how the cultures of The House function, what is valuable to them in trade and travel, and what to sell where. Not only is it a fascinating exercise, but it has also improved my gameplay, as I simply _know_ more about the systems of the cities I am traveling between. 
 
 
+## Troubleshooting
+Getting the network graph to work was a lot more difficult when my data wasn't fed to me in a collab notebook, I learned. I ended up having to make my own CSV and populate it myself. This took... several hours. 
+
+I made an Index.md file, which was supposed to be the index file for an HTML version of my site, but after three hours of troubleshooting, I couldn't get it work! 
+I assume it has something to do with subfoldering and the like, where the Index needs to be the top-level folder, but reorganizing this much of my work is beyond my ken at this point in time. I did give a good shot at troubleshooting, though! I tried changing launch parameters, getting into the Jekyll error code and running it again with adjustments, and even trying to forge a path through in HTML, but I am not a particularly experienced coder, unfortunately. Regardless, I have submitted it as a cluster, instead! 
+
+Update- Now the website is showing only this text. I think I've identified the problem. Lets see if I can fix it, by making index.md a subfolder-holder!
+
+
 
 
 
