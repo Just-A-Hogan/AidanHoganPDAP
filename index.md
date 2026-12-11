@@ -4,3 +4,5 @@ I assume it has something to do with subfoldering and the like, where the Index 
 Now the website i shwoing only this text. I think I've identified the problem. Lets see if I can fix it! 
 
 ... I couldn't. I'll leave it here, though, and include the link, so my troubles with HTML can be clearly illuminated. 
+
+- 12/10 edit. Wait a second. I can just copy over the contents from my central page.
