@@ -1,1 +1,2 @@
-
+This was supposed to be the index file for an HTML version of my site, but after three hours of troubleshooting, I couldn't get it work! 
+I assume it has something to do with subfoldering and the like, where the Index needs to be the top-level folder, but reorganizing this much of my work is beyond my ken at this point in time. I did give a good shot at troubleshooting, though! I tried changing launch parameters, getting into the Jekyll error code and running it again with adjustments, and even trying to forge a path through in HTML, but I am not a particularly experienced coder, unfortunately. Regardless, I have submitted it as a cluster, instead! 
