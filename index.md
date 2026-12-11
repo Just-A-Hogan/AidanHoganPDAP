@@ -6,6 +6,7 @@ Now the website i shwoing only this text. I think I've identified the problem. L
 ... I couldn't. I'll leave it here, though, and include the link, so my troubles with HTML can be clearly illuminated. 
 
 - 12/10 edit. Wait a second. I can just copy over the contents from my central page.
+- It worked! 
 
 - My PDAP sought to research travel patterns across states in The House, a dimension from a very carefully constructed videogame about surviving in the house as a traveler, and creating a network node graph of travel distribution patterns. the Paradata Tab Contains my process, and the insights I have gained from collecting and processing this data. 
 
