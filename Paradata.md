@@ -47,7 +47,7 @@ I assume it has something to do with subfoldering and the like, where the Index 
 
 Update- Now the website is showing only this text. I think I've identified the problem. Lets see if I can fix it, by making index.md a subfolder-holder!
 
-
+15 minutes later update- yeah it didnt work either. I've just submitted it as the repository, now :(. It was a lot easier doing it as an exercise! 
 
 
 
